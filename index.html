@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NhP2 Media — Pocket Cinema Suite</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="hero" id="home">
+  <img class="hero-bg" src="assets/header.jpg" alt="" />
+  <div class="hero-overlay"></div>
+
+  <nav class="topbar">
+    <div class="brand">
+      <img class="brand-logo" src="assets/logo.png" alt="NhP2" />
+      <div>
+        <div class="brand-title">Pocket Cinema Suite</div>
+        <div class="brand-sub">NhP2 Media • Prompt Tools</div>
+      </div>
+    </div>
+    <div class="navlinks">
+      <a class="active" href="index.html">Home</a>
+      <a href="pocket-cinema.html">Pocket Cinema</a>
+      <a href="ai-photo-os.html">AI Photo OS</a>
+    
+      <a href="face-replace.html">Face Replace</a></div>
+  </nav>
+
+  <div class="hero-content">
+    <h1>One design, two tools — no more juggling</h1>
+    <p>
+      This merges the visual language of your Pocket Cinema Prompt Generator with AI Photo OS.
+      You get one consistent navigation, branding, and layout — while keeping everything static and GitHub Pages-friendly.
+    </p>
+    <div class="badges">
+      <span class="badge">Client-side only</span>
+      <span class="badge">Identity-safe prompts</span>
+      <span class="badge">LM Arena / Flux-ready</span>
+      <span class="badge">Prompt Lint</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section grid-2">
+    <div class="card">
+      <h2>Pocket Cinema — Prompt Generator</h2>
+      <p class="muted">
+        Your existing tool (nhp2media-svg.github.io) in the same design system. If embedding is blocked,
+        the page provides a direct open button.
+      </p>
+      <div class="row">
+        <a class="btn primary" href="pocket-cinema.html">Open Pocket Cinema</a>
+        <a class="btn" href="https://nhp2media-svg.github.io/" target="_blank" rel="noopener">Open Original</a>
+      </div>
+      <hr class="sep" />
+      <p class="small muted">
+        Note: If the embedded version shows blank, that means the original site blocks iframes. Use “Open Original”.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>AI Photo OS</h2>
+      <p class="muted">
+        Identity-safe image-to-image prompt builder with drift risk scoring, prompt lint, and curated library.
+        Built specifically for photo enhancement, texture/grain, upscale, pose/angle, and strict composites.
+      </p>
+      <div class="row">
+        <a class="btn primary" href="ai-photo-os.html">Open AI Photo OS</a>
+        <a class="btn" href="face-replace.html">Open Face Replace</a>
+        <a class="btn" href="#how">How it works</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section card" id="how">
+    <h2>How this “merge” works</h2>
+    <p class="muted">
+      We keep both tools static and separate, but unify them under one branded shell:
+    </p>
+    <ul class="muted">
+      <li>Shared header + navigation + typography + color tokens.</li>
+      <li>Pocket Cinema page embeds your existing tool (with a fallback link if embedding is blocked).</li>
+      <li>AI Photo OS runs locally as its own page, with no external JSON dependencies.</li>
+    </ul>
+  </section>
+
+  <div class="footer">
+    <div>© 2025–2026 Nathan Histed — NhP2 Media</div>
+    <div class="muted small">Static site • No tracking • GitHub Pages-ready</div>
+  </div>
+</main>
+</body>
+</html>
